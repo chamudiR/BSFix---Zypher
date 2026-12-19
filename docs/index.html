@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BSFix</title>
+<meta name="claude:search" content="Project website for BSFix, an automated IoT unit for Black Soldier Fly farming that turns organic waste into larvae for animal feed and compost. Visitors read about the problem, how the unit and app work, who it is for, climate impact, the two-year roadmap and the team, and can send an enquiry. Dark soil-brown and leaf-green landing page with an illustrated cutaway of the unit.">
+<meta name="description" content="BSFix automates Black Soldier Fly farming so farmers, hotels, aquariums and home gardeners can turn organic waste into animal feed and compost, without technical knowledge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="BSFix home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#8fd14f"/><ellipse cx="13" cy="14" rx="9" ry="4.5" transform="rotate(-30 13 14)" fill="#f3e6c6" opacity=".9"/><ellipse cx="13" cy="26" rx="9" ry="4.5" transform="rotate(30 13 26)" fill="#f3e6c6" opacity=".9"/><ellipse cx="21" cy="20" rx="10" ry="4" fill="#22170e"/><circle cx="31.5" cy="20" r="3.6" fill="#22170e"/></svg>
+      BSFix
+    </a>
+    <nav aria-label="Sections">
+      <a href="#problem">Problem</a>
+      <a href="#how">How it works</a>
+      <a href="#platform">Platform</a>
+      <a href="#users">Who it's for</a>
+      <a href="#impact">Impact</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#team">Team</a>
+      <a class="cta" href="#contact">Get involved</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="band dark hero">
+  <div class="wrap">
+    <div>
+      <h1>Organic waste in. Animal feed and compost out.</h1>
+      <p class="lede">BSFix is an automated, IoT-based Black Soldier Fly farming unit. It lets farmers, hotels, aquariums and home gardeners turn food waste into protein-rich larvae and organic fertiliser, with no technical knowledge needed.</p>
+      <div class="actions">
+        <a class="btn primary" href="#how">See how it works</a>
+        <a class="btn ghost" href="#contact">Pilot a unit</a>
+      </div>
+      <ul class="facts">
+        <li>Prototype in development</li>
+        <li>Designed in Sri Lanka</li>
+        <li>Pilots with three BSF farms</li>
+      </ul>
+    </div>
+    <figure>
+      <svg viewBox="0 0 640 500" role="img" aria-labelledby="unitTitle">
+        <title id="unitTitle">Cutaway of the BSFix unit: waste goes in through an inlet, flies breed in a mesh chamber, larvae feed in trays watched by climate sensors, and a drawer collects compost. Larvae feed and compost come out, and a phone app shows the unit's readings.</title>
+        <defs>
+          <linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#ece6d7"/><stop offset="1" stop-color="#c8bea9"/></linearGradient>
+          <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2d24"/><stop offset="1" stop-color="#101813"/></linearGradient>
+          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".45"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient>
+          <pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 0H7M0 0V7" stroke="#8a9a90" stroke-width=".7" opacity=".45"/></pattern>
+          <g id="fly">
+            <ellipse cx="-1" cy="-4" rx="8" ry="3" transform="rotate(-25 -1 -4)" fill="#8fdbe4" opacity=".6"/>
+            <ellipse cx="-1" cy="4" rx="8" ry="3" transform="rotate(25 -1 4)" fill="#6cc3cf" opacity=".6"/>
+            <ellipse cx="0" cy="0" rx="7" ry="2.7" fill="#0b0b0b"/>
+            <circle cx="7.5" cy="0" r="2.5" fill="#151515"/>
+          </g>
+          <g id="larvae">
+            <rect x="0" y="0" width="13" height="5" rx="2.5" fill="#f3e6c6" transform="rotate(12)"/>
+            <rect x="22" y="6" width="13" height="5" rx="2.5" fill="#efdcb2" transform="rotate(-8 22 6)"/>
+            <rect x="44" y="-2" width="13" height="5" rx="2.5" fill="#f3e6c6" transform="rotate(20 44 -2)"/>
+            <rect x="64" y="8" width="13" height="5" rx="2.5" fill="#e9d4a6" transform="rotate(-15 64 8)"/>
+            <rect x="88" y="0" width="13" height="5" rx="2.5" fill="#f3e6c6" transform="rotate(6 88 0)"/>
+            <rect x="110" y="7" width="13" height="5" rx="2.5" fill="#efdcb2" transform="rotate(-20 110 7)"/>
+            <rect x="132" y="1" width="13" height="5" rx="2.5" fill="#f3e6c6" transform="rotate(14 132 1)"/>
+            <rect x="12" y="13" width="13" height="5" rx="2.5" fill="#e9d4a6" transform="rotate(-6 12 13)"/>
+            <rect x="56" y="15" width="13" height="5" rx="2.5" fill="#f3e6c6" transform="rotate(9 56 15)"/>
+            <rect x="98" y="15" width="13" height="5" rx="2.5" fill="#efdcb2" transform="rotate(-12 98 15)"/>
+            <rect x="142" y="14" width="13" height="5" rx="2.5" fill="#f3e6c6" transform="rotate(4 142 14)"/>
+          </g>
+        </defs>
+
+        <ellipse cx="330" cy="466" rx="305" ry="20" fill="#120b06"/>
+
+        <!-- unit body -->
+        <path d="M410 56 L438 66 V446 L410 440 Z" fill="#8f846f"/>
+        <rect x="150" y="50" width="262" height="392" rx="12" fill="url(#steel)"/>
+        <path d="M162 51.5 H400" stroke="#fff" stroke-width="2" opacity=".7"/>
+        <rect x="144" y="38" width="276" height="18" rx="6" fill="#a99d86"/>
+        <path d="M150 42 H414" stroke="#d8cfbc" stroke-width="2"/>
+        <rect x="168" y="440" width="18" height="22" fill="#3f3124"/>
+        <rect x="378" y="440" width="18" height="22" fill="#3f3124"/>
+
+        <!-- breeding chamber -->
+        <rect x="170" y="70" width="222" height="110" rx="6" fill="#1b231f"/>
+        <path d="M262 76 h44 l30 100 h-104 z" fill="url(#glow)"/>
+        <rect x="262" y="74" width="44" height="6" rx="3" fill="#ffe9a8"/>
+        <use href="#fly" transform="translate(200 104) rotate(-15)"/>
+        <use href="#fly" transform="translate(238 140) rotate(20)"/>
+        <use href="#fly" transform="translate(292 118) rotate(-40)"/>
+        <use href="#fly" transform="translate(338 150) rotate(10)"/>
+        <use href="#fly" transform="translate(360 98) rotate(160)"/>
+        <use href="#fly" transform="translate(214 164) rotate(-5)"/>
+        <rect x="170" y="70" width="222" height="110" rx="6" fill="url(#mesh)"/>
+        <rect x="170" y="70" width="222" height="110" rx="6" fill="none" stroke="#7d7462" stroke-width="3"/>
+
+        <!-- trays -->
+        <g>
+          <rect x="170" y="198" width="180" height="46" rx="4" fill="#6d5a40"/>
+          <rect x="176" y="204" width="168" height="32" rx="2" fill="#3c2819"/>
+          <use href="#larvae" transform="translate(182 210)"/>
+          <path d="M170 198 H350" stroke="#9c8665" stroke-width="2"/>
+          <rect x="170" y="260" width="180" height="46" rx="4" fill="#6d5a40"/>
+          <rect x="176" y="266" width="168" height="32" rx="2" fill="#3c2819"/>
+          <use href="#larvae" transform="translate(184 272) scale(.98)"/>
+          <path d="M170 260 H350" stroke="#9c8665" stroke-width="2"/>
+        </g>
+
+        <!-- sensor module -->
+        <rect x="358" y="198" width="46" height="40" rx="5" fill="#26302b"/>
+        <rect x="364" y="205" width="22" height="10" rx="2" fill="#3a4a41"/>
+        <circle cx="395" cy="210" r="4" fill="#8fd14f"/>
+        <path d="M368 226 h28 M368 231 h18" stroke="#5d6f64" stroke-width="2"/>
+        <rect x="358" y="262" width="46" height="40" rx="5" fill="#26302b"/>
+        <circle cx="395" cy="274" r="4" fill="#8fd14f"/>
+        <path d="M368 288 h28 M368 293 h18" stroke="#5d6f64" stroke-width="2"/>
+        <g fill="none" stroke="#8fd14f" stroke-width="2.5" stroke-linecap="round">
+          <path d="M440 214 a10 10 0 0 1 0 16"/>
+          <path d="M450 206 a20 20 0 0 1 0 32"/>
+          <path d="M460 198 a30 30 0 0 1 0 48"/>
+        </g>
+
+        <!-- compost drawer -->
+        <rect x="170" y="322" width="222" height="96" rx="6" fill="#b3a993"/>
+        <rect x="178" y="330" width="206" height="30" rx="3" fill="#3a271a"/>
+        <g fill="#5b3e29"><circle cx="196" cy="342" r="3"/><circle cx="222" cy="350" r="2.5"/><circle cx="251" cy="340" r="3"/><circle cx="283" cy="352" r="2.5"/><circle cx="312" cy="343" r="3"/><circle cx="341" cy="351" r="2.5"/><circle cx="366" cy="341" r="3"/></g>
+        <rect x="178" y="366" width="206" height="44" rx="4" fill="#d6cdb8"/>
+        <rect x="254" y="383" width="54" height="9" rx="4.5" fill="#5a4836"/>
+        <path d="M180 366 H382" stroke="#f4efe3" stroke-width="2"/>
+
+        <!-- waste inlet -->
+        <path d="M74 136 H154 V206 L118 188 Z" fill="#b4a891"/>
+        <path d="M74 136 H154 V146 H80 Z" fill="#8f846f"/>
+        <path d="M118 188 L154 206 V196 Z" fill="#8f846f"/>
+        <circle cx="94" cy="128" r="9" fill="#f08a24"/>
+        <path d="M104 132 q14 -22 30 -6" stroke="#f2c230" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M126 130 q10 -16 24 -10 q-8 14 -24 10z" fill="#6fbf3a"/>
+        <circle cx="112" cy="123" r="5" fill="#7a4a2a"/>
+        <path d="M82 120 q6 -10 16 -6 q-4 8 -16 6z" fill="#4f9a2c"/>
+
+        <!-- flow arrow to outputs -->
+        <path d="M396 400 C 430 420, 440 440, 466 428" fill="none" stroke="#8fd14f" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <path d="M460 420 l10 8 -12 4" fill="none" stroke="#8fd14f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- outputs -->
+        <path d="M474 420 H546 L540 458 H480 Z" fill="#d98b2b"/>
+        <path d="M540 420 L534 458 H540 L546 420 Z" fill="#b06d1c"/>
+        <ellipse cx="510" cy="420" rx="36" ry="7" fill="#f3e6c6"/>
+        <path d="M490 418 q6 -4 10 0 M506 421 q6 -4 10 0 M522 417 q6 -4 10 0" stroke="#cdb486" stroke-width="1.5" fill="none"/>
+        <path d="M566 404 Q560 432 566 460 H618 Q624 432 618 404 Q606 396 592 400 Q578 396 566 404 Z" fill="#8b6b45"/>
+        <path d="M606 404 Q616 432 610 460 H618 Q624 432 618 404 Z" fill="#6e5234"/>
+        <path d="M580 402 q12 -8 24 0" stroke="#4a3520" stroke-width="3" fill="none"/>
+        <ellipse cx="626" cy="462" rx="12" ry="4" fill="#3a271a"/>
+
+        <!-- phone -->
+        <rect x="484" y="152" width="128" height="236" rx="20" fill="#0e0e0e"/>
+        <rect x="486" y="154" width="124" height="232" rx="18" fill="none" stroke="#3a3a3a"/>
+        <rect x="492" y="166" width="112" height="208" rx="12" fill="url(#screen)"/>
+        <text x="502" y="190" fill="#9fb5a6" font-size="11" font-family="Archivo,sans-serif">My BSFix unit</text>
+        <text x="502" y="222" fill="#ffffff" font-size="24" font-weight="800" font-family="Archivo,sans-serif">29°C</text>
+        <text x="502" y="238" fill="#9fb5a6" font-size="10" font-family="Archivo,sans-serif">tray temperature</text>
+        <text x="502" y="268" fill="#ffffff" font-size="24" font-weight="800" font-family="Archivo,sans-serif">65%</text>
+        <text x="502" y="284" fill="#9fb5a6" font-size="10" font-family="Archivo,sans-serif">humidity</text>
+        <g fill="#8fd14f"><rect x="502" y="318" width="10" height="16" rx="2"/><rect x="518" y="310" width="10" height="24" rx="2"/><rect x="534" y="314" width="10" height="20" rx="2"/><rect x="550" y="302" width="10" height="32" rx="2"/><rect x="566" y="306" width="10" height="28" rx="2"/><rect x="582" y="298" width="10" height="36" rx="2"/></g>
+        <rect x="502" y="346" width="92" height="18" rx="9" fill="#8fd14f"/>
+        <text x="548" y="358.5" fill="#22170e" font-size="9.5" font-weight="700" text-anchor="middle" font-family="Archivo,sans-serif">Sell by-products</text>
+
+        <!-- labels -->
+        <g font-family="Archivo,sans-serif" font-size="15" font-weight="600" fill="#e9dcc6">
+          <text x="14" y="88">Breeding chamber</text>
+          <text x="20" y="236">Waste inlet</text>
+          <text x="14" y="300">Larvae trays</text>
+          <text x="14" y="392">Compost drawer</text>
+          <text x="436" y="108">Climate sensors</text>
+          <text x="548" y="142" text-anchor="middle">BSFix app</text>
+          <text x="510" y="490" text-anchor="middle">Larvae feed</text>
+          <text x="594" y="490" text-anchor="middle">Compost</text>
+        </g>
+        <g stroke="#e9dcc6" stroke-width="1.2" fill="none" opacity=".75">
+          <path d="M140 92 L182 104"/>
+          <path d="M60 222 L104 176"/>
+          <path d="M110 296 L186 282"/>
+          <path d="M128 388 L196 372"/>
+          <path d="M470 114 L400 204"/>
+        </g>
+      </svg>
+      <figcaption>Concept illustration. App readings are examples.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="problem">
+  <div class="wrap split">
+    <div>
+      <h2>Organic waste is burned, dumped or buried, and the climate pays for it</h2>
+      <p class="lede">In hostels, canteens, restaurants and public spaces, food waste is still thrown away on the assumption that nature will take care of it. It doesn't. The usual ways of getting rid of it release methane and toxic smoke and put people's health at risk.</p>
+      <div class="big">Nearly 10%</div>
+      <p class="bigcap">of global greenhouse gas emissions are linked to food that is lost or wasted.</p>
+      <p class="note">Source: UNEP Food Waste Index Report 2021, which puts the share at 8–10%.</p>
+    </div>
+    <div>
+      <ul class="methods">
+        <li><b>Open dumping</b><span>Rotting waste gives off methane, draws pests and pollutes nearby land and water.</span></li>
+        <li><b>Burning</b><span>Smoke from burning waste harms air quality and the health of people nearby.</span></li>
+        <li><b>Landfilling</b><span>Buried food breaks down without air and becomes a steady source of methane.</span></li>
+        <li><b>Manual BSF farming</b><span>The Black Soldier Fly is a clean alternative, but on the farms we visited in Sri Lanka the work is manual and slow, so few people take it up.</span></li>
+      </ul>
+      <blockquote>
+        <p>“When handling biodegradable waste and waste not containing any toxic contaminants priorities must be given for biological processing such as composting, anaerobic digestion or any other appropriate biological processing for stabilization of waste.”</p>
+        <cite>Central Environmental Authority, Technical Guidelines on Solid Waste Management in Sri Lanka</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="how">
+  <div class="wrap">
+    <h2>Black Soldier Fly larvae do the work. BSFix does the rest.</h2>
+    <p class="lede">The Black Soldier Fly turns organic waste into useful products without harming the environment. Farming it has meant daily manual handling. BSFix automates the whole cycle in one compact unit.</p>
+    <ol class="steps">
+      <li>
+        <svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#33241a"/><path d="M20 32 H56 L52 60 H24 Z" fill="#c8bea9"/><path d="M52 32 H56 L52 60 H49 Z" fill="#8f846f"/><circle cx="30" cy="27" r="6" fill="#f08a24"/><path d="M36 30 q8 -14 18 -4" stroke="#f2c230" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M40 26 q6 -10 14 -6 q-4 8 -14 6z" fill="#6fbf3a"/></svg>
+        <h3>Add organic waste</h3>
+        <p>Kitchen scraps, crop residue and other food waste go in through the inlet.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#33241a"/><rect x="14" y="40" width="48" height="16" rx="3" fill="#3c2819"/><rect x="18" y="36" width="16" height="7" rx="3.5" fill="#f3e6c6" transform="rotate(-10 26 40)"/><rect x="36" y="40" width="16" height="7" rx="3.5" fill="#efdcb2" transform="rotate(12 44 44)"/><rect x="26" y="47" width="16" height="7" rx="3.5" fill="#f3e6c6"/><circle cx="54" cy="24" r="7" fill="#26302b"/><circle cx="54" cy="24" r="3" fill="#8fd14f"/></svg>
+        <h3>Larvae feed, sensors watch</h3>
+        <p>Larvae eat through the waste while sensors keep temperature and humidity right, without daily hand work.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#33241a"/><path d="M14 40 H36 L33 58 H17 Z" fill="#d98b2b"/><ellipse cx="25" cy="40" rx="11" ry="4" fill="#f3e6c6"/><path d="M44 34 Q40 46 44 58 H62 Q66 46 62 34 Q53 29 44 34 Z" fill="#8b6b45"/><path d="M47 33 q6 -5 12 0" stroke="#4a3520" stroke-width="2.5" fill="none"/></svg>
+        <h3>Harvest two products</h3>
+        <p>Protein-rich larvae become feed for poultry and fish. The leftover frass is a rich organic compost.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#33241a"/><rect x="25" y="13" width="26" height="50" rx="6" fill="#0e0e0e"/><rect x="28" y="18" width="20" height="38" rx="3" fill="#1f2d24"/><g fill="#8fd14f"><rect x="31" y="42" width="3" height="10"/><rect x="36" y="36" width="3" height="16"/><rect x="41" y="39" width="3" height="13"/></g><rect x="31" y="23" width="14" height="4" rx="2" fill="#9fb5a6"/></svg>
+        <h3>Track and sell</h3>
+        <p>The BSFix app shows how each unit is doing and lets users sell what they produce.</p>
+      </li>
+    </ol>
+    <div class="result">
+      <div class="big">Up to 60–70%</div>
+      <p>less organic waste by volume, according to studies of Black Soldier Fly larvae, with a far lower carbon footprint than conventional waste processing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band cream" id="platform">
+  <div class="wrap">
+    <h2>More than a unit: a connected platform</h2>
+    <p class="lede">Every BSFix owner joins a mobile and web platform. It turns a single machine into part of a community-driven circular economy around organic waste.</p>
+    <div class="features">
+      <div><h3>Monitor your unit</h3><p>Live readings from each unit: how much waste it has processed, what it has produced and whether conditions need attention, with alerts when something is off.</p></div>
+      <div><h3>Share know-how</h3><p>Guides, user stories and answers from other BSF farmers, so newcomers can learn from people who have done it.</p></div>
+      <div><h3>Sell by-products</h3><p>A built-in marketplace where users sell larvae and compost to farmers and buyers who need them, so waste becomes income.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="users">
+  <div class="wrap">
+    <h2>Built for anyone who has organic waste</h2>
+    <p class="lede">Most of the people we design for are in low- and middle-income brackets and have no access to advanced waste systems. BSFix gives them a reason to adopt it: it solves a waste problem and earns money.</p>
+    <div class="users">
+      <div>
+        <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="var(--band)"/><use href="#fly" transform="translate(24 26) scale(1.9)"/></svg>
+        <div><h3>BSF farmers</h3><p>Automation replaces hours of manual tray handling, so farms can grow without more labour.</p></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="var(--band)"/><ellipse cx="27" cy="31" rx="13" ry="10" fill="#d98b2b"/><circle cx="18" cy="20" r="7" fill="#d98b2b"/><path d="M15 13 q3 -5 6 0" fill="#e0443a"/><path d="M11 20 l-5 2 5 2z" fill="#f2c230"/><circle cx="17" cy="19" r="1.4" fill="#22170e"/></svg>
+        <div><h3>Poultry farmers</h3><p>Produce protein-rich feed on site from the farm's own waste and spend less on bought feed.</p></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="var(--band)"/><path d="M10 26 Q22 12 36 26 Q22 40 10 26Z" fill="#3fb6c6"/><path d="M36 26 L44 18 V34 Z" fill="#2c8f9c"/><circle cx="17" cy="24" r="1.6" fill="#22170e"/></svg>
+        <div><h3>Fish farmers and aquariums</h3><p>A steady, natural source of high-protein larvae for feeding fish, made from organic waste.</p></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="var(--band)"/><path d="M26 44 V24" stroke="#4f9a2c" stroke-width="3"/><path d="M26 28 Q14 26 14 14 Q26 16 26 28Z" fill="#6fbf3a"/><path d="M26 24 Q38 22 38 10 Q26 12 26 24Z" fill="#8fd14f"/><path d="M14 44 H38" stroke="#5b3e29" stroke-width="4" stroke-linecap="round"/></svg>
+        <div><h3>Vegetable and fruit growers</h3><p>Frass compost improves soil health and reduces dependence on chemical fertilisers.</p></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="var(--band)"/><path d="M12 34 Q12 18 26 18 Q40 18 40 34Z" fill="#c8bea9"/><path d="M36 34 Q36 22 28 19 Q40 20 40 34Z" fill="#a99d86"/><circle cx="26" cy="16" r="2.5" fill="#a99d86"/><rect x="9" y="34" width="34" height="4" rx="2" fill="#5a4836"/></svg>
+        <div><h3>Hotels and restaurants</h3><p>Eco-friendly kitchens can process food waste on site instead of sending it to the dump.</p></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="var(--band)"/><path d="M12 26 L26 13 L40 26 V40 H12Z" fill="#d6cdb8"/><path d="M26 13 L40 26 V40 H34 V26Z" fill="#b3a993"/><path d="M9 27 L26 11 L43 27" stroke="#8b6b45" stroke-width="3" fill="none" stroke-linejoin="round"/><rect x="22" y="30" width="8" height="10" fill="#5a4836"/></svg>
+        <div><h3>Households and home gardeners</h3><p>A compact unit turns household scraps into compost for the garden.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band cream" id="impact">
+  <div class="wrap split">
+    <div>
+      <h2>Less methane, healthier soil, new income</h2>
+      <p class="lede">Replacing dumping, burning and landfill with BSFix changes three things we can measure. Each unit reports the waste it processes and what it produces, so impact is counted, not guessed.</p>
+      <ul class="outcomes">
+        <li>Less food waste sent to landfills and dumps, which cuts methane emissions.</li>
+        <li>More organic compost in use, which improves soil health and reduces dependence on chemical fertilisers.</li>
+        <li>Less demand for conventional animal feed, whose production often drives deforestation and heavy resource use.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Sustainable Development Goals we contribute to</h3>
+      <div class="sdgs">
+        <div class="sdg" style="background:#b0811f"><b>2</b><span>Zero hunger<small>Affordable, locally made feed and fertiliser</small></span></div>
+        <div class="sdg" style="background:#d8301b"><b>5</b><span>Gender equality<small>Equal room for women in sustainable agribusiness</small></span></div>
+        <div class="sdg" style="background:#a21942"><b>8</b><span>Decent work and economic growth<small>Micro-enterprises and local value chains</small></span></div>
+        <div class="sdg" style="background:#9a6e1f"><b>12</b><span>Responsible consumption and production<small>Waste kept in a circular economy</small></span></div>
+        <div class="sdg" style="background:#3f7e44"><b>13</b><span>Climate action<small>Fewer emissions from landfilling and burning</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="roadmap">
+  <div class="wrap">
+    <h2>Two years from prototype to marketplace</h2>
+    <p class="lede">BSFix is at the prototype stage. The plan below takes it through field trials on working farms to a public launch of the platform and marketplace.</p>
+    <div class="gantt" id="gantt" role="table" aria-label="Project workplan by quarter">
+      <div class="grow head" role="row"><div class="lab" role="columnheader">Activity</div><div><div class="qhead years"><span>Year 1</span><span>Year 2</span></div><div class="qhead"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span></div></div></div>
+    </div>
+    <div class="sites">
+      <div><b>Pannala</b><span>North Western Province · pilot farm</span></div>
+      <div><b>Wattala</b><span>Western Province · pilot farm</span></div>
+      <div><b>Matara</b><span>Southern Province · pilot farm</span></div>
+    </div>
+    <p class="note" style="margin-top:16px">After the pilots: units for chicken farmers across Sri Lanka, then for eco-friendly hotels and restaurants.</p>
+  </div>
+</section>
+
+<section class="band dark" id="model">
+  <div class="wrap">
+    <h2>How BSFix sustains itself</h2>
+    <p class="lede">A hybrid model keeps the project running after seed funding, while grants, climate innovation competitions and impact investors help it scale.</p>
+    <div class="model">
+      <div><h3>Unit sales</h3><p>Direct sales of BSFix units to farms, businesses and households. The design is modular, so it adapts to different waste volumes.</p></div>
+      <div><h3>Platform subscription</h3><p>Paid access to monitoring, marketplace services and user support on the BSFix platform.</p></div>
+      <div><h3>Partnership deployments</h3><p>Units placed in marginalised communities through donor-funded and impact-investment partners, NGOs, co-operatives and local governments.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cream" id="team">
+  <div class="wrap">
+    <h2>The team</h2>
+    <p class="lede">A three-person team from Sri Lanka that saw how hard Black Soldier Fly farming is by hand, and set out to automate it.</p>
+    <div class="team">
+      <div><div class="av" style="background:#8fd14f">DM</div><h3>Demitha Manawadu</h3><p>Team lead. Leads research on Black Soldier Fly farming and the overall design.</p></div>
+      <div><div class="av" style="background:#3fb6c6">MM</div><h3>Muftee Mysan</h3><p>Mechanical designer. Shapes the unit's mechanics and researches the social factors behind adoption.</p></div>
+      <div><div class="av" style="background:#e9b44c">CG</div><h3>Chamudi Gamage</h3><p>Prototyping developer. Builds the breeding unit and composting system, and presents the project.</p></div>
+    </div>
+    <p class="support">With engineering guidance from lecturers and professors at the University of Moratuwa, Faculty of Engineering, and field insight from the owners of BSF farms in Matara and Pannala, who shaped what BSFix needed to fix.</p>
+  </div>
+</section>
+
+<section class="band dark" id="contact">
+  <div class="wrap split">
+    <div>
+      <h2>Get involved</h2>
+      <p class="lede">We're looking for farms to pilot units, partners to help deploy them, and anyone with organic waste who wants to turn it into value.</p>
+      <ul class="outcomes" style="color:#e5d9c6">
+        <li>Run a pilot unit on your farm and help shape the design.</li>
+        <li>Partner with us as an NGO, co-operative, university or local authority.</li>
+        <li>Invest in or fund deployments in communities that need them.</li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="full"><label for="role">I am a</label>
+        <select id="role" name="role">
+          <option>BSF farmer</option>
+          <option>Poultry, fish or crop farmer</option>
+          <option>Hotel or restaurant</option>
+          <option>Aquarium</option>
+          <option>Household or home gardener</option>
+          <option>Partner, funder or investor</option>
+          <option>Student or researcher</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="full"><label for="msg">Message</label><textarea id="msg" name="msg" placeholder="Tell us about your waste, your farm or how you'd like to help"></textarea></div>
+      <div class="full"><button class="btn primary" type="submit">Send message</button></div>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="band" style="padding-block:32px">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#8fd14f"/><ellipse cx="13" cy="14" rx="9" ry="4.5" transform="rotate(-30 13 14)" fill="#f3e6c6" opacity=".9"/><ellipse cx="13" cy="26" rx="9" ry="4.5" transform="rotate(30 13 26)" fill="#f3e6c6" opacity=".9"/><ellipse cx="21" cy="20" rx="10" ry="4" fill="#22170e"/><circle cx="31.5" cy="20" r="3.6" fill="#22170e"/></svg>
+      BSFix
+    </a>
+    <span>Smart Black Soldier Fly farming for organic waste · Sri Lanka</span>
+    <span>© <span id="year">2026</span> BSFix team</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
